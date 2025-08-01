@@ -1,0 +1,1164 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef0123456789",
+    "english_word": "Abstruse",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "深奧的；難懂的",
+    "example_sentence": "The philosopher's theories were so abstruse that few could fully grasp them."
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-bcde-f01234567890",
+    "english_word": "Acrimonious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "尖刻的；嚴厲的",
+    "example_sentence": "Their divorce was an acrimonious affair, marked by bitter accusations."
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-cdef-012345678901",
+    "english_word": "Anachronism",
+    "part_of_speech": "n.",
+    "chinese_meaning": "時代錯誤；不合時宜的人事物",
+    "example_sentence": "A typewriter in a modern office building is an anachronism."
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-def0-123456789012",
+    "english_word": "Capricious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "反覆無常的；任性的",
+    "example_sentence": "The weather in the mountains can be very capricious."
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-ef01-234567890123",
+    "english_word": "Chicanery",
+    "part_of_speech": "n.",
+    "chinese_meaning": "詭計；欺騙",
+    "example_sentence": "He was accused of chicanery and dishonesty in business dealings."
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-f012-345678901234",
+    "english_word": "Cognizant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "知曉的；察覺的",
+    "example_sentence": "We must be cognizant of the potential risks involved."
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-0123-456789012345",
+    "english_word": "Dichotomy",
+    "part_of_speech": "n.",
+    "chinese_meaning": "二分法；對立",
+    "example_sentence": "The film explores the dichotomy between good and evil."
+  },
+  {
+    "id": "b8c9d0e1-f2a3-4567-1234-567890123456",
+    "english_word": "Disingenuous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "不真誠的；不坦率的",
+    "example_sentence": "It was disingenuous of him to pretend he didn't know about the problem."
+  },
+  {
+    "id": "c9d0e1f2-a3b4-5678-2345-678901234567",
+    "english_word": "Eschew",
+    "part_of_speech": "v.",
+    "chinese_meaning": "避開；戒除",
+    "example_sentence": "He was a strict vegetarian who eschewed all meat products."
+  },
+  {
+    "id": "d0e1f2a3-b4c5-6789-3456-789012345678",
+    "english_word": "Euphemism",
+    "part_of_speech": "n.",
+    "chinese_meaning": "委婉語；M修辭",
+    "example_sentence": "'Passed away' is a common euphemism for 'died'."
+  },
+  {
+    "id": "e1f2a3b4-c5d6-7890-4567-890123456789",
+    "english_word": "Fastidious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "挑剔的；追求完美的",
+    "example_sentence": "He's very fastidious about his appearance and always dresses impeccably."
+  },
+  {
+    "id": "f2a3b4c5-d6e7-8901-5678-901234567890",
+    "english_word": "Gregarious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "好交際的；群居的 (重複但適用於C2語境)",
+    "example_sentence": "Though a brilliant academic, he was not particularly gregarious outside of conferences."
+  },
+  {
+    "id": "a3b4c5d6-e7f8-9012-6789-012345678901",
+    "english_word": "Hegemony",
+    "part_of_speech": "n.",
+    "chinese_meaning": "霸權；支配權",
+    "example_sentence": "The fall of the empire marked the end of its global hegemony."
+  },
+  {
+    "id": "b4c5d6e7-f8a9-0123-7890-123456789012",
+    "english_word": "Idiosyncrasy",
+    "part_of_speech": "n.",
+    "chinese_meaning": "怪癖；特點",
+    "example_sentence": "One of his idiosyncrasies was his habit of always wearing odd socks."
+  },
+  {
+    "id": "c5d6e7f8-a9b0-1234-8901-234567890123",
+    "english_word": "Malinger",
+    "part_of_speech": "v.",
+    "chinese_meaning": "裝病以逃避工作",
+    "example_sentence": "The manager suspected he was malingering to avoid the difficult assignment."
+  },
+  {
+    "id": "d6e7f8a9-b0c1-2345-9012-345678901234",
+    "english_word": "Obsequious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "諂媚的；阿諛奉承的",
+    "example_sentence": "The new employee was overly obsequious towards the CEO."
+  },
+  {
+    "id": "e7f8a9b0-c1d2-3456-0123-456789012345",
+    "english_word": "Panacea",
+    "part_of_speech": "n.",
+    "chinese_meaning": "萬靈丹；萬能藥",
+    "example_sentence": "Some people believe that technology is a panacea for all societal problems."
+  },
+  {
+    "id": "f8a9b0c1-d2e3-4567-1234-567890123456",
+    "english_word": "Pernicious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "有害的；惡性的 (重複但適用於C2語境)",
+    "example_sentence": "The pernicious effects of corporate greed on society cannot be overstated."
+  },
+  {
+    "id": "a9b0c1d2-e3f4-5678-2345-678901234567",
+    "english_word": "Propensity",
+    "part_of_speech": "n.",
+    "chinese_meaning": "傾向；習性",
+    "example_sentence": "He has a propensity for exaggeration when telling stories."
+  },
+  {
+    "id": "b0c1d2e3-f4a5-6789-3456-789012345678",
+    "english_word": "Recalcitrant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "頑固的；不服從的 (重複但適用於C2語境)",
+    "example_sentence": "The school struggled to manage the recalcitrant students who constantly disrupted classes."
+  },
+  {
+    "id": "c1d2e3f4-a5b6-7890-4567-890123456789",
+    "english_word": "Reticent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "沉默寡言的；含蓄的",
+    "example_sentence": "He was reticent about his past, revealing little to anyone."
+  },
+  {
+    "id": "d2e3f4a5-b6c7-8901-5678-901234567890",
+    "english_word": "Subterfuge",
+    "part_of_speech": "n.",
+    "chinese_meaning": "詭計；伎倆",
+    "example_sentence": "The spy used a clever subterfuge to escape detection."
+  },
+  {
+    "id": "e3f4a5b6-c7d8-9012-6789-012345678901",
+    "english_word": "Surreptitious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "秘密的；偷偷摸摸的",
+    "example_sentence": "They held surreptitious meetings to plan their protest."
+  },
+  {
+    "id": "f4a5b6c7-d8e9-0123-7890-123456789012",
+    "english_word": "Tenuous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "微弱的；稀薄的；站不住腳的",
+    "example_sentence": "Their claim to the property was based on a tenuous connection to the original owner."
+  },
+  {
+    "id": "a5b6c7d8-e9f0-1234-8901-234567890123",
+    "english_word": "Voracious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "貪婪的；食量大的",
+    "example_sentence": "He has a voracious appetite for knowledge, constantly reading books."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-abcd-ef0123456789",
+    "english_word": "Ameliorate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "改善；改良",
+    "example_sentence": "New policies were introduced to ameliorate the living conditions in rural areas."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-bcde-f01234567890",
+    "english_word": "Ameliorate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "改善；改良",
+    "example_sentence": "New policies were introduced to ameliorate the living conditions in rural areas."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-cdef-012345678901",
+    "english_word": "Amorphous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "無定形的；無組織的",
+    "example_sentence": "The amorphous blob of jelly wobbled on the plate."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-def0-123456789012",
+    "english_word": "Anathema",
+    "part_of_speech": "n.",
+    "chinese_meaning": "詛咒；令人厭惡的事物",
+    "example_sentence": "For strict vegetarians, meat is anathema."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-ef01-234567890123",
+    "english_word": "Ascetic",
+    "part_of_speech": "adj./n.",
+    "chinese_meaning": "禁慾的；苦行的；禁慾者",
+    "example_sentence": "He led an ascetic life, devoid of luxury."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-f012-345678901234",
+    "english_word": "Assiduous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "勤奮的；刻苦的",
+    "example_sentence": "She was an assiduous student, always completing her assignments on time."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-0123-456789012345",
+    "english_word": "Augment",
+    "part_of_speech": "v.",
+    "chinese_meaning": "增加；擴大",
+    "example_sentence": "He augmented his income by working a second job."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-1234-567890123456",
+    "english_word": "Banal",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "平庸的；陳腐的",
+    "example_sentence": "His speech was full of banal clichés."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-2345-678901234567",
+    "english_word": "Bellicose",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "好戰的；好鬥的",
+    "example_sentence": "The dictator's bellicose rhetoric worried the international community."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-3456-789012345678",
+    "english_word": "Celerity",
+    "part_of_speech": "n.",
+    "chinese_meaning": "迅速；敏捷",
+    "example_sentence": "The police responded with celerity to the emergency call."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-4567-890123456789",
+    "english_word": "Circumlocution",
+    "part_of_speech": "n.",
+    "chinese_meaning": "迂迴的說法；託辭",
+    "example_sentence": "His answer was a series of circumlocutions, avoiding the direct question."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-5678-901234567890",
+    "english_word": "Concomitant",
+    "part_of_speech": "adj./n.",
+    "chinese_meaning": "伴隨的；同時發生的；伴隨物",
+    "example_sentence": "Loss of memory is a concomitant of aging."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-6789-012345678901",
+    "english_word": "Consternation",
+    "part_of_speech": "n.",
+    "chinese_meaning": "驚愕；驚慌失措",
+    "example_sentence": "To her consternation, she realized she had left her keys at home."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-7890-123456789012",
+    "english_word": "Deleterious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "有害的；有毒的",
+    "example_sentence": "The deleterious effects of pollution on the environment are well-documented."
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-8901-234567890123",
+    "english_word": "Demagogue",
+    "part_of_speech": "n.",
+    "chinese_meaning": "煽動者；蠱惑民心的政客",
+    "example_sentence": "The demagogue used fear and prejudice to gain power."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-9012-345678901234",
+    "english_word": "Didactic",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "說教的；教誨的",
+    "example_sentence": "The novel was criticized for its overly didactic tone."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-0123-456789012345",
+    "english_word": "Disparate",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "不同的；不相干的",
+    "example_sentence": "The committee was composed of people with disparate views."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-1234-567890123456",
+    "english_word": "Ebullient",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "熱情洋溢的；興高采烈的",
+    "example_sentence": "Her ebullient personality made her a joy to be around."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-2345-678901234567",
+    "english_word": "Effervescent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "冒泡的；活潑的；興奮的",
+    "example_sentence": "She has an effervescent personality that brightens any room."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-3456-789012345678",
+    "english_word": "Egregious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "極其惡劣的；震驚的",
+    "example_sentence": "It was an egregious error that led to the company's downfall."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-4567-890123456789",
+    "english_word": "Enervate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "使衰弱；使失去活力",
+    "example_sentence": "The prolonged illness had completely enervated him."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-5678-901234567890",
+    "english_word": "Ephemeral",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "短暫的；瞬息萬變的",
+    "example_sentence": "Fashions are often ephemeral."
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-6789-012345678901",
+    "english_word": "Equanimity",
+    "part_of_speech": "n.",
+    "chinese_meaning": "平靜；沉著",
+    "example_sentence": "She faced the crisis with remarkable equanimity."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-7890-123456789012",
+    "english_word": "Erudite",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "博學的；有學問的",
+    "example_sentence": "The professor was an erudite scholar with vast knowledge."
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-8901-234567890123",
+    "english_word": "Exacerbate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "惡化；加劇",
+    "example_sentence": "The harsh criticism only served to exacerbate his anxiety."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-9012-345678901234",
+    "english_word": "Exigent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "緊急的；迫切的",
+    "example_sentence": "The exigent circumstances required immediate action."
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-0123-456789012345",
+    "english_word": "Extol",
+    "part_of_speech": "v.",
+    "chinese_meaning": "頌揚；讚美",
+    "example_sentence": "He extolled the virtues of hard work and perseverance."
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-1234-567890123456",
+    "english_word": "Facetious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "輕浮的；開玩笑的",
+    "example_sentence": "His facetious remarks during the serious meeting were inappropriate."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-2345-678901234567",
+    "english_word": "Fatuous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "愚蠢的；昏庸的",
+    "example_sentence": "It was a fatuous decision that nobody supported."
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-3456-789012345678",
+    "english_word": "Fidelity",
+    "part_of_speech": "n.",
+    "chinese_meaning": "忠誠；信實",
+    "example_sentence": "He pledged his fidelity to the king."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-4567-890123456789",
+    "english_word": "Fulsome",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "過度的；言過其實的 (常含貶義)",
+    "example_sentence": "The politician received fulsome praise, which seemed insincere."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-5678-901234567890",
+    "english_word": "Garrulous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "喋喋不休的；多嘴的",
+    "example_sentence": "The garrulous old man told endless stories about his youth."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-6789-012345678901",
+    "english_word": "Harangue",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "長篇大論的訓斥；訓斥",
+    "example_sentence": "The coach delivered a lengthy harangue to his underperforming team."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-7890-123456789012",
+    "english_word": "Ignominious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "可恥的；不名譽的",
+    "example_sentence": "The team suffered an ignominious defeat in the final."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-8901-234567890123",
+    "english_word": "Impecunious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "貧窮的；一貧如洗的",
+    "example_sentence": "He spent his impecunious youth dreaming of success."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-9012-345678901234",
+    "english_word": "Imperturbable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "沉著的；不易興奮的",
+    "example_sentence": "Despite the chaos, the conductor remained imperturbable."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-0123-456789012346",
+    "english_word": "Inchoate",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "剛開始的；未成熟的",
+    "example_sentence": "Her ideas were still inchoate and needed more development."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-1234-567890123467",
+    "english_word": "Inculcate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "灌輸；諄諄教誨",
+    "example_sentence": "The teacher tried to inculcate a love of learning in her students."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-2345-678901234678",
+    "english_word": "Indefatigable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "不知疲倦的；不屈不撓的",
+    "example_sentence": "The indefatigable researcher worked tirelessly on her project."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-3456-789012346789",
+    "english_word": "Indolent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "懶惰的；怠惰的",
+    "example_sentence": "His indolent nature made him avoid any strenuous activity."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-4567-890123467890",
+    "english_word": "Ineffable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "難以言喻的；不可言傳的",
+    "example_sentence": "The beauty of the sunset was almost ineffable."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-5678-901234678901",
+    "english_word": "Inexorable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "不可阻擋的；無情的",
+    "example_sentence": "The inexorable march of time affects us all."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-6789-012345678902",
+    "english_word": "Inimical",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "敵意的；有害的",
+    "example_sentence": "The new policy proved inimical to economic growth."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-7890-123456789023",
+    "english_word": "Inscrutable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "難以理解的；莫測高深的",
+    "example_sentence": "He had an inscrutable expression that revealed nothing."
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-8901-234567890234",
+    "english_word": "Intransigent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "不妥協的；不讓步的",
+    "example_sentence": "The negotiations failed due to the intransigent stance of both parties."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-9012-345678902345",
+    "english_word": "Lachrymose",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "愛哭的；催人淚下的",
+    "example_sentence": "The lachrymose movie made everyone in the audience cry."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-0123-456789023456",
+    "english_word": "Languid",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "倦怠的；無力的",
+    "example_sentence": "A languid afternoon was spent reading by the pool."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-1234-567890234567",
+    "english_word": "Meticulous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "一絲不苟的；非常仔細的",
+    "example_sentence": "She was meticulous in her preparations for the presentation."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-2345-678901234568",
+    "english_word": "Mollify",
+    "part_of_speech": "v.",
+    "chinese_meaning": "安撫；平息",
+    "example_sentence": "He tried to mollify her anger with a sincere apology."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-3456-789012345689",
+    "english_word": "Nefarious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "邪惡的；不道德的",
+    "example_sentence": "The police uncovered a nefarious plot to rob the bank."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-4567-890123456790",
+    "english_word": "Obfuscate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "使模糊；使困惑",
+    "example_sentence": "Some politicians obfuscate the truth to confuse voters."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-5678-901234567891",
+    "english_word": "Ostensibly",
+    "part_of_speech": "adv.",
+    "chinese_meaning": "表面上；據稱",
+    "example_sentence": "He resigned ostensibly due to ill health, but rumors suggested otherwise."
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-6789-012345678902",
+    "english_word": "Palliative",
+    "part_of_speech": "adj./n.",
+    "chinese_meaning": "緩解的；姑息的；緩解劑",
+    "example_sentence": "The hospice provides palliative care to terminally ill patients."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-7890-123456789013",
+    "english_word": "Paradigm",
+    "part_of_speech": "n.",
+    "chinese_meaning": "範例；典範",
+    "example_sentence": "The invention of the internet marked a paradigm shift in communication."
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-8901-234567890124",
+    "english_word": "Pedantic",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "迂腐的；賣弄學問的",
+    "example_sentence": "His pedantic insistence on trivial details annoyed everyone."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-9012-345678901235",
+    "english_word": "Perfidious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "不忠的；背叛的",
+    "example_sentence": "The perfidious traitor revealed the secrets to the enemy."
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-0123-456789012346",
+    "english_word": "Perfunctory",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "敷衍的；草率的",
+    "example_sentence": "He gave a perfunctory nod of greeting before rushing past."
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-1234-567890123457",
+    "english_word": "Pervasive",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "普遍的；彌漫的",
+    "example_sentence": "The pervasive smell of dampness filled the old house."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-2345-678901234568",
+    "english_word": "Philanthropic",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "慈善的；博愛的",
+    "example_sentence": "The billionaire was known for his philanthropic endeavors."
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-3456-789012345679",
+    "english_word": "Placid",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "平靜的；溫和的",
+    "example_sentence": "The lake was placid in the early morning light."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-4567-890123456780",
+    "english_word": "Plethora",
+    "part_of_speech": "n.",
+    "chinese_meaning": "過多；過剩",
+    "example_sentence": "The report contained a plethora of unnecessary details."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-5678-901234567891",
+    "english_word": "Poignant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "辛酸的；感人的",
+    "example_sentence": "The photograph was a poignant reminder of his childhood."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-6789-012345678902",
+    "english_word": "Preclude",
+    "part_of_speech": "v.",
+    "chinese_meaning": "阻止；排除",
+    "example_sentence": "His poor health precluded him from joining the expedition."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-7890-123456789013",
+    "english_word": "Profligate",
+    "part_of_speech": "adj./n.",
+    "chinese_meaning": "揮霍無度的；浪費的；放蕩者",
+    "example_sentence": "His profligate spending habits led him to bankruptcy."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-8901-234567890124",
+    "english_word": "Proliferate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "激增；迅速繁殖",
+    "example_sentence": "Rumors about the scandal proliferated rapidly."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-9012-345678901235",
+    "english_word": "Propagate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "繁殖；傳播",
+    "example_sentence": "The organization aimed to propagate its message of peace."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-0123-456789012347",
+    "english_word": "Pugnacious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "好鬥的；好戰的",
+    "example_sentence": "The politician was known for his pugnacious debating style."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-1234-567890123468",
+    "english_word": "Quixotic",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "異想天開的；不切實際的",
+    "example_sentence": "His quixotic quest to save the world seemed noble but unrealistic."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-2345-678901234679",
+    "english_word": "Rancor",
+    "part_of_speech": "n.",
+    "chinese_meaning": "深仇；怨恨",
+    "example_sentence": "Years of unresolved conflict bred deep rancor between the families."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-3456-789012346780",
+    "english_word": "Repudiate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "否認；拒絕接受",
+    "example_sentence": "He repudiated the claims made against his character."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-4567-890123467891",
+    "english_word": "Rescind",
+    "part_of_speech": "v.",
+    "chinese_meaning": "廢除；撤銷",
+    "example_sentence": "The company decided to rescind the job offer due to new circumstances."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-5678-901234678902",
+    "english_word": "Sagacious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "睿智的；聰明的",
+    "example_sentence": "The sagacious leader made wise decisions for his people."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-6789-012345678903",
+    "english_word": "Salubrious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "有益健康的；宜人的",
+    "example_sentence": "The mountain air was bracing and salubrious."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-7890-123456789024",
+    "english_word": "Sanctimonious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "假裝虔誠的；偽善的",
+    "example_sentence": "His sanctimonious pronouncements about morality rang hollow."
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-8901-234567890235",
+    "english_word": "Sardonic",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "嘲諷的；譏諷的",
+    "example_sentence": "He delivered a sardonic commentary on modern politics."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-9012-345678902346",
+    "english_word": "Soporific",
+    "part_of_speech": "adj./n.",
+    "chinese_meaning": "催眠的；安眠藥",
+    "example_sentence": "The professor's monotone voice had a soporific effect on the students."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-0123-456789023457",
+    "english_word": "Spurious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "虛假的；偽造的",
+    "example_sentence": "The detective quickly exposed the spurious alibi."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-1234-567890234568",
+    "english_word": "Superfluous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "多餘的；不必要的",
+    "example_sentence": "The removal of superfluous details made the report much clearer."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-2345-678901234569",
+    "english_word": "Sycophant",
+    "part_of_speech": "n.",
+    "chinese_meaning": "馬屁精；奉承者",
+    "example_sentence": "The royal court was full of sycophants eager to please the king."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-3456-789012345680",
+    "english_word": "Taciturn",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "沉默寡言的；不愛說話的",
+    "example_sentence": "The taciturn man rarely contributed to group discussions."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-4567-890123456791",
+    "english_word": "Ubiquitous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "普遍存在的；無處不在的",
+    "example_sentence": "Plastic waste is ubiquitous in our oceans."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-5678-901234567892",
+    "english_word": "Vacillate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "猶豫不決；搖擺不定",
+    "example_sentence": "She continued to vacillate between the two career paths."
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-6789-012345678903",
+    "english_word": "Vehement",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "激烈的；熱情的",
+    "example_sentence": "He expressed his vehement opposition to the proposed reforms."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-7890-123456789014",
+    "english_word": "Venerate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "尊敬；崇敬",
+    "example_sentence": "Many cultures venerate their elders and ancestors."
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-8901-234567890125",
+    "english_word": "Vicarious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "間接體驗的；替代的",
+    "example_sentence": "She felt a vicarious thrill watching her favorite team win."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-9012-345678901236",
+    "english_word": "Vindicate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "證明...無罪；證明...正確",
+    "example_sentence": "The new evidence helped to vindicate his reputation."
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-0123-456789012348",
+    "english_word": "Vituperative",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "謾罵的；責罵的",
+    "example_sentence": "He endured a torrent of vituperative criticism from his opponents."
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-1234-567890123459",
+    "english_word": "Wanton",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "恣意的；惡意的；放蕩的",
+    "example_sentence": "The act of wanton destruction caused widespread outrage."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-2345-678901234570",
+    "english_word": "Zealot",
+    "part_of_speech": "n.",
+    "chinese_meaning": "狂熱者；熱心者",
+    "example_sentence": "He was a political zealot, unwavering in his beliefs."
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-3456-789012345681",
+    "english_word": "Abjure",
+    "part_of_speech": "v.",
+    "chinese_meaning": "發誓放棄；公開放棄",
+    "example_sentence": "He abjured his former beliefs and embraced a new philosophy."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-4567-890123456792",
+    "english_word": "Accolade",
+    "part_of_speech": "n.",
+    "chinese_meaning": "榮譽；讚揚",
+    "example_sentence": "The film received numerous accolades, including an Oscar."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-5678-901234567803",
+    "english_word": "Admonish",
+    "part_of_speech": "v.",
+    "chinese_meaning": "告誡；訓誡",
+    "example_sentence": "The teacher admonished the student for talking during the exam."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-6789-012345678914",
+    "english_word": "Alacrity",
+    "part_of_speech": "n.",
+    "chinese_meaning": "敏捷；樂意",
+    "example_sentence": "She accepted the challenge with alacrity."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-7890-123456789025",
+    "english_word": "Anomalous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "反常的；不規則的",
+    "example_sentence": "The anomalous results perplexed the scientists."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-8901-234567890336",
+    "english_word": "Antipathy",
+    "part_of_speech": "n.",
+    "chinese_meaning": "厭惡；反感",
+    "example_sentence": "There was a strong antipathy between the two rival teams."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-9012-345678904447",
+    "english_word": "Apotheosis",
+    "part_of_speech": "n.",
+    "chinese_meaning": "神化；典範",
+    "example_sentence": "His performance was the apotheosis of acting."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-0123-456789055558",
+    "english_word": "Arcane",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "神秘的；晦澀的",
+    "example_sentence": "The ancient texts contained arcane knowledge."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-1234-567890666669",
+    "english_word": "Belligerent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "好戰的；交戰的",
+    "example_sentence": "The belligerent tone of the speech worried diplomats."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-2345-678907777780",
+    "english_word": "Celerity",
+    "part_of_speech": "n.",
+    "chinese_meaning": "敏捷；迅速",
+    "example_sentence": "The firefighter acted with impressive celerity to save the child."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-3456-789088888891",
+    "english_word": "Conflagration",
+    "part_of_speech": "n.",
+    "chinese_meaning": "大火；衝突",
+    "example_sentence": "The city was engulfed in a massive conflagration."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-4567-890999999902",
+    "english_word": "Conundrum",
+    "part_of_speech": "n.",
+    "chinese_meaning": "難題；謎語",
+    "example_sentence": "The issue of climate change presents a complex conundrum for policymakers."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-5678-901000000003",
+    "english_word": "Copious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "豐富的；大量的",
+    "example_sentence": "She took copious notes during the lecture to ensure she didn't miss anything."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-6789-011111111114",
+    "english_word": "Debilitate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "使虛弱；使衰弱",
+    "example_sentence": "The severe illness greatly debilitated her."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-7890-122222222225",
+    "english_word": "Delineate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "描繪；勾勒",
+    "example_sentence": "The artist delineated the features of the landscape with great precision."
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-8901-233333333336",
+    "english_word": "Diffident",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "缺乏自信的；羞怯的",
+    "example_sentence": "He was diffident about expressing his opinions in public."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-9012-344444444447",
+    "english_word": "Dilatory",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "拖延的；遲緩的",
+    "example_sentence": "The government's dilatory response to the crisis was criticized."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-0123-455555555558",
+    "english_word": "Discomfit",
+    "part_of_speech": "v.",
+    "chinese_meaning": "使窘迫；使不安",
+    "example_sentence": "He was discomfited by the unexpected question."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-1234-566666666669",
+    "english_word": "Epitome",
+    "part_of_speech": "n.",
+    "chinese_meaning": "縮影；典範",
+    "example_sentence": "She is the epitome of elegance and grace."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-2345-677777777780",
+    "english_word": "Equivocate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "說模棱兩可的話；支吾",
+    "example_sentence": "When confronted with the truth, he continued to equivocate."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-3456-788888888891",
+    "english_word": "Fortuitous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "偶然的；幸運的",
+    "example_sentence": "It was a fortuitous encounter that led to their collaboration."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-4567-899999999902",
+    "english_word": "Gnostic",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "靈知的；有靈知能力的",
+    "example_sentence": "His Gnostic insights into ancient texts were remarkable."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-5678-900000000013",
+    "english_word": "Heterogeneous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "異質的；不均勻的",
+    "example_sentence": "The class was a heterogeneous mix of students from various backgrounds."
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-6789-011111111114",
+    "english_word": "Imbroglio",
+    "part_of_speech": "n.",
+    "chinese_meaning": "複雜的局面；糾葛",
+    "example_sentence": "The political imbroglio made it impossible to reach a consensus."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-7890-122222222225",
+    "english_word": "Impugn",
+    "part_of_speech": "v.",
+    "chinese_meaning": "質疑；非難",
+    "example_sentence": "He refused to impugn the motives of his colleagues."
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-8901-233333333336",
+    "english_word": "Insidious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "陰險的；潛伏的",
+    "example_sentence": "The insidious propaganda slowly corrupted the minds of the people."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-9012-344444444447",
+    "english_word": "Inveterate",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "根深蒂固的；積習難改的",
+    "example_sentence": "He was an inveterate smoker, unable to kick the habit."
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-0123-455555555558",
+    "english_word": "Jubilant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "歡欣鼓舞的；喜氣洋洋的",
+    "example_sentence": "The jubilant crowd celebrated their team's victory."
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-1234-566666666669",
+    "english_word": "Lassitude",
+    "part_of_speech": "n.",
+    "chinese_meaning": "疲倦；倦怠",
+    "example_sentence": "A feeling of lassitude settled over her after the strenuous hike."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-2345-677777777780",
+    "english_word": "Mendacious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "虛假的；說謊的",
+    "example_sentence": "The journalist was accused of publishing mendacious reports."
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-3456-788888888891",
+    "english_word": "Mercurial",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "反覆無常的；水銀的",
+    "example_sentence": "Her mercurial moods made it difficult to predict her reactions."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-4567-899999999902",
+    "english_word": "Mundane",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "世俗的；平凡的",
+    "example_sentence": "He found his mundane office job incredibly boring."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-5678-900000000013",
+    "english_word": "Nonchalant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "漠不關心的；冷淡的",
+    "example_sentence": "He responded with a nonchalant shrug, showing no concern."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-6789-011111111114",
+    "english_word": "Obviate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "消除；避免",
+    "example_sentence": "The new security system will obviate the need for constant patrols."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-7890-122222222225",
+    "english_word": "Onerous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "繁重的；有負擔的",
+    "example_sentence": "The task of cleaning the entire house was onerous."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-8901-233333333336",
+    "english_word": "Parsimonious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "吝嗇的；節儉的",
+    "example_sentence": "She was so parsimonious that she reused tea bags."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-9012-344444444447",
+    "english_word": "Pellucid",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "清晰的；透明的",
+    "example_sentence": "The author's pellucid prose made the complex subject easy to grasp."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-0123-455555555558",
+    "english_word": "Penchant",
+    "part_of_speech": "n.",
+    "chinese_meaning": "嗜好；傾向",
+    "example_sentence": "He had a strong penchant for classical music."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-1234-566666666669",
+    "english_word": "Peremptory",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "專橫的；不容反駁的",
+    "example_sentence": "He issued a peremptory order, leaving no room for discussion."
+  },
+  {
+    "id": "c4d5d4e5-a6b7-8901-2345-677777777780",
+    "english_word": "Pithy",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "簡潔有力的；精闢的",
+    "example_sentence": "Her response was pithy and to the point."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-3456-788888888891",
+    "english_word": "Prognosticate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "預測；預言",
+    "example_sentence": "It's difficult to prognosticate the outcome of the election."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-4567-899999999902",
+    "english_word": "Propitious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "吉祥的；有利的",
+    "example_sentence": "The conditions were propitious for a successful harvest."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-5678-900000000013",
+    "english_word": "Pungent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "刺鼻的；尖刻的",
+    "example_sentence": "The pungent odor of garlic filled the kitchen."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-6789-011111111114",
+    "english_word": "Querulous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "抱怨的；發牢騷的",
+    "example_sentence": "He became querulous after a long and tiring day."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-7890-122222222225",
+    "english_word": "Recidivism",
+    "part_of_speech": "n.",
+    "chinese_meaning": "再犯；累犯",
+    "example_sentence": "Programs are being implemented to reduce the rate of recidivism."
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-8901-233333333336",
+    "english_word": "Remonstrate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "抗議；抱怨",
+    "example_sentence": "He remonstrated with the referee about the unfair decision."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-9012-344444444447",
+    "english_word": "Sanguine",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "樂觀的；自信的",
+    "example_sentence": "He remained sanguine about his chances of success despite the setbacks."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-0123-455555555558",
+    "english_word": "Solipsism",
+    "part_of_speech": "n.",
+    "chinese_meaning": "唯我論",
+    "example_sentence": "His extreme egoism bordered on solipsism."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-1234-566666666669",
+    "english_word": "Stentorian",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "聲音洪亮的",
+    "example_sentence": "The drill sergeant issued his orders in a stentorian voice."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-2345-677777777780",
+    "english_word": "Supercilious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "傲慢的；輕蔑的",
+    "example_sentence": "The supercilious waiter treated them with disdain."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-3456-788888888891",
+    "english_word": "Truculent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "好鬥的；好戰的",
+    "example_sentence": "His truculent attitude made him unpopular among his peers."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-4567-899999999902",
+    "english_word": "Vacuous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "空虛的；愚蠢的",
+    "example_sentence": "He gave a vacuous smile, indicating he hadn't understood."
+  }
+]

@@ -1,0 +1,905 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "english_word": "Achieve",
+    "part_of_speech": "v.",
+    "chinese_meaning": "達成；實現",
+    "example_sentence": "She worked hard to achieve her goals."
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-67890abcdef0",
+    "english_word": "Benefit",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "利益；好處；有益於",
+    "example_sentence": "Eating healthy food will benefit your overall health."
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-7890abcdef01",
+    "english_word": "Challenge",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "挑戰；質疑",
+    "example_sentence": "Learning a new language can be a real challenge."
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-890abcdef012",
+    "english_word": "Connect",
+    "part_of_speech": "v.",
+    "chinese_meaning": "連接；聯繫",
+    "example_sentence": "Can you connect this printer to my computer?"
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-5678-90abcdef0123",
+    "english_word": "Decide",
+    "part_of_speech": "v.",
+    "chinese_meaning": "決定",
+    "example_sentence": "We need to decide what to do next."
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-6789-0abcdef01234",
+    "english_word": "Depend",
+    "part_of_speech": "v.",
+    "chinese_meaning": "依賴；取決於",
+    "example_sentence": "Our picnic plans depend on the weather."
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-7890-abcdef012345",
+    "english_word": "Develop",
+    "part_of_speech": "v.",
+    "chinese_meaning": "發展；培養",
+    "example_sentence": "The city plans to develop a new park."
+  },
+  {
+    "id": "b8c9d0e1-f2a3-4567-8901-bcdef0123456",
+    "english_word": "Environment",
+    "part_of_speech": "n.",
+    "chinese_meaning": "環境",
+    "example_sentence": "We should protect our natural environment."
+  },
+  {
+    "id": "c9d0e1f2-a3b4-5678-9012-cdef01234567",
+    "english_word": "Estimate",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "估計；估價",
+    "example_sentence": "I estimate the project will take about two weeks."
+  },
+  {
+    "id": "d0e1f2a3-b4c5-6789-0123-def012345678",
+    "english_word": "Feature",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "特色；特徵；以…為特色",
+    "example_sentence": "The new phone has several impressive features."
+  },
+  {
+    "id": "e1f2a3b4-c5d6-7890-1234-ef0123456789",
+    "english_word": "Global",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "全球的；全世界的",
+    "example_sentence": "Climate change is a global issue."
+  },
+  {
+    "id": "f2a3b4c5-d6e7-8901-2345-f0123456789a",
+    "english_word": "Improve",
+    "part_of_speech": "v.",
+    "chinese_meaning": "改善；提高",
+    "example_sentence": "She wants to improve her English speaking skills."
+  },
+  {
+    "id": "a3b4c5d6-e7f8-9012-3456-0123456789ab",
+    "english_word": "Individual",
+    "part_of_speech": "n./adj.",
+    "chinese_meaning": "個人；個別的",
+    "example_sentence": "Each individual has unique talents."
+  },
+  {
+    "id": "b4c5d6e7-f8a9-0123-4567-123456789abc",
+    "english_word": "Maintain",
+    "part_of_speech": "v.",
+    "chinese_meaning": "維持；保養",
+    "example_sentence": "It's important to maintain a healthy diet."
+  },
+  {
+    "id": "c5d6e7f8-a9b0-1234-5678-23456789abcd",
+    "english_word": "Material",
+    "part_of_speech": "n./adj.",
+    "chinese_meaning": "材料；物質的",
+    "example_sentence": "What material is this shirt made from?"
+  },
+  {
+    "id": "d6e7f8a9-b0c1-2345-6789-3456789abcde",
+    "english_word": "Opportunity",
+    "part_of_speech": "n.",
+    "chinese_meaning": "機會",
+    "example_sentence": "This is a great opportunity to learn something new."
+  },
+  {
+    "id": "e7f8a9b0-c1d2-3456-7890-456789abcdef",
+    "english_word": "Participate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "參與；參加",
+    "example_sentence": "Everyone is encouraged to participate in the discussion."
+  },
+  {
+    "id": "f8a9b0c1-d2e3-4567-8901-56789abcdef0",
+    "english_word": "Perform",
+    "part_of_speech": "v.",
+    "chinese_meaning": "執行；表演",
+    "example_sentence": "The students will perform a play next week."
+  },
+  {
+    "id": "a9b0c1d2-e3f4-5678-9012-6789abcdef01",
+    "english_word": "Protect",
+    "part_of_speech": "v.",
+    "chinese_meaning": "保護",
+    "example_sentence": "Wear sunscreen to protect your skin from the sun."
+  },
+  {
+    "id": "b0c1d2e3-f4a5-6789-0123-789abcdef012",
+    "english_word": "Provide",
+    "part_of_speech": "v.",
+    "chinese_meaning": "提供",
+    "example_sentence": "The hotel provides free breakfast for guests."
+  },
+  {
+    "id": "c1d2e3f4-a5b6-7890-1234-89abcdef0123",
+    "english_word": "Recognize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "認出；承認",
+    "example_sentence": "I didn't recognize him at first because he'd changed so much."
+  },
+  {
+    "id": "d2e3f4a5-b6c7-8901-2345-9abcdef01234",
+    "english_word": "Resource",
+    "part_of_speech": "n.",
+    "chinese_meaning": "資源",
+    "example_sentence": "Water is a precious natural resource."
+  },
+  {
+    "id": "e3f4a5b6-c7d8-9012-3456-abcdef012345",
+    "english_word": "Respond",
+    "part_of_speech": "v.",
+    "chinese_meaning": "回應；答覆",
+    "example_sentence": "Please respond to my email as soon as possible."
+  },
+  {
+    "id": "f4a5b6c7-d8e9-0123-4567-bcdef0123456",
+    "english_word": "Situation",
+    "part_of_speech": "n.",
+    "chinese_meaning": "情況；處境",
+    "example_sentence": "We need to assess the current situation carefully."
+  },
+  {
+    "id": "a5b6c7d8-e9f0-1234-5678-cdef01234567",
+    "english_word": "Suggest",
+    "part_of_speech": "v.",
+    "chinese_meaning": "建議；暗示",
+    "example_sentence": "I suggest we take a break now."
+  },
+  {
+    "id": "g1h2i3j4-k5l6-7890-1234-567890abcde8",
+    "english_word": "Access",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "存取；接近；通道",
+    "example_sentence": "Do you have access to the internet?"
+  },
+  {
+    "id": "h2i3j4k5-l6m7-8901-2345-67890abcdef9",
+    "english_word": "Analyze",
+    "part_of_speech": "v.",
+    "chinese_meaning": "分析",
+    "example_sentence": "We need to analyze the data carefully."
+  },
+  {
+    "id": "i3j4k5l6-m7n8-9012-3456-7890abcdef0a",
+    "english_word": "Approach",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "方法；接近",
+    "example_sentence": "Her approach to the problem was unique."
+  },
+  {
+    "id": "j4k5l6m7-n8o9-0123-4567-890abcdef0b",
+    "english_word": "Area",
+    "part_of_speech": "n.",
+    "chinese_meaning": "區域；範圍",
+    "example_sentence": "This is a quiet residential area."
+  },
+  {
+    "id": "k5l6m7n8-o9p0-1234-5678-90abcdef0c",
+    "english_word": "Assume",
+    "part_of_speech": "v.",
+    "chinese_meaning": "假設；認為",
+    "example_sentence": "Don't assume anything without checking the facts."
+  },
+  {
+    "id": "l6m7n8o9-p0q1-2345-6789-0abcdef0d",
+    "english_word": "Attitude",
+    "part_of_speech": "n.",
+    "chinese_meaning": "態度",
+    "example_sentence": "He has a positive attitude towards life."
+  },
+  {
+    "id": "m7n8o9p0-q1r2-3456-7890-abcdef0e",
+    "english_word": "Claim",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "聲稱；要求",
+    "example_sentence": "She claims to be innocent."
+  },
+  {
+    "id": "n8o9p0q1-r2s3-4567-8901-bcdef0f",
+    "english_word": "Community",
+    "part_of_speech": "n.",
+    "chinese_meaning": "社區；社群",
+    "example_sentence": "The local community supports this project."
+  },
+  {
+    "id": "o9p0q1r2-s3t4-5678-9012-cdef0g",
+    "english_word": "Concern",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "關心；擔憂",
+    "example_sentence": "His main concern is his children's education."
+  },
+  {
+    "id": "p0q1r2s3-t4u5-6789-0123-def0h",
+    "english_word": "Consist",
+    "part_of_speech": "v.",
+    "chinese_meaning": "組成；包含",
+    "example_sentence": "The team consists of five members."
+  },
+  {
+    "id": "q1r2s3t4-u5v6-7890-1234-ef0i",
+    "english_word": "Culture",
+    "part_of_speech": "n.",
+    "chinese_meaning": "文化",
+    "example_sentence": "We learned a lot about Japanese culture."
+  },
+  {
+    "id": "r2s3t4u5-v6w7-8901-2345-f0j",
+    "english_word": "Despite",
+    "part_of_speech": "prep.",
+    "chinese_meaning": "儘管；雖然",
+    "example_sentence": "Despite the rain, we went for a walk."
+  },
+  {
+    "id": "s3t4u5v6-w7x8-9012-3456-01k",
+    "english_word": "Element",
+    "part_of_speech": "n.",
+    "chinese_meaning": "要素；元素",
+    "example_sentence": "Trust is a key element in any relationship."
+  },
+  {
+    "id": "t4u5v6w7-x8y9-0123-4567-12l",
+    "english_word": "Establish",
+    "part_of_speech": "v.",
+    "chinese_meaning": "建立；創立",
+    "example_sentence": "The company was established in 1990."
+  },
+  {
+    "id": "u5v6w7x8-y9z0-1234-5678-23m",
+    "english_word": "Evidence",
+    "part_of_speech": "n.",
+    "chinese_meaning": "證據",
+    "example_sentence": "There is no evidence to support his claim."
+  },
+  {
+    "id": "v6w7x8y9-z0a1-2345-6789-34n",
+    "english_word": "Expert",
+    "part_of_speech": "n./adj.",
+    "chinese_meaning": "專家；熟練的",
+    "example_sentence": "She is an expert in ancient history."
+  },
+  {
+    "id": "w7x8y9z0-a1b2-3456-7890-45o",
+    "english_word": "Factor",
+    "part_of_speech": "n.",
+    "chinese_meaning": "因素",
+    "example_sentence": "Cost is an important factor in our decision."
+  },
+  {
+    "id": "x8y9z0a1-b2c3-4567-8901-56p",
+    "english_word": "Focus",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "專注；焦點",
+    "example_sentence": "Please focus on your work."
+  },
+  {
+    "id": "y9z0a1b2-c3d4-5678-9012-67q",
+    "english_word": "Function",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "功能；運作",
+    "example_sentence": "The new machine has many useful functions."
+  },
+  {
+    "id": "z0a1b2c3-d4e5-6789-0123-78r",
+    "english_word": "Impact",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "影響；衝擊",
+    "example_sentence": "The new policy will have a significant impact on the economy."
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-89s",
+    "english_word": "Indicate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "指示；表明",
+    "example_sentence": "The arrows indicate the direction."
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-90t",
+    "english_word": "Issue",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "議題；問題；發行",
+    "example_sentence": "We need to discuss this important issue."
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-01u",
+    "english_word": "Major",
+    "part_of_speech": "adj./n.",
+    "chinese_meaning": "主要的；主修科目",
+    "example_sentence": "This is a major problem."
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-12v",
+    "english_word": "Method",
+    "part_of_speech": "n.",
+    "chinese_meaning": "方法",
+    "example_sentence": "What method did you use to solve the problem?"
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-5678-23w",
+    "english_word": "Objective",
+    "part_of_speech": "n./adj.",
+    "chinese_meaning": "目標；客觀的",
+    "example_sentence": "Our main objective is to finish the project on time."
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-6789-34x",
+    "english_word": "Option",
+    "part_of_speech": "n.",
+    "chinese_meaning": "選擇",
+    "example_sentence": "You have two options: stay or leave."
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-7890-45y",
+    "english_word": "Period",
+    "part_of_speech": "n.",
+    "chinese_meaning": "期間；時期",
+    "example_sentence": "The Roman Empire lasted for a long period."
+  },
+  {
+    "id": "b8c9d0e1-f2a3-4567-8901-56z",
+    "english_word": "Positive",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "積極的；正面的",
+    "example_sentence": "Try to maintain a positive outlook."
+  },
+  {
+    "id": "c9d0e1f2-a3b4-5678-9012-67aa",
+    "english_word": "Principle",
+    "part_of_speech": "n.",
+    "chinese_meaning": "原則；原理",
+    "example_sentence": "She has strong moral principles."
+  },
+  {
+    "id": "d0e1f2a3-b4c5-6789-0123-78bb",
+    "english_word": "Process",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "過程；處理",
+    "example_sentence": "Learning a new skill is a slow process."
+  },
+  {
+    "id": "e1f2a3b4-c5d6-7890-1234-89cc",
+    "english_word": "Purpose",
+    "part_of_speech": "n.",
+    "chinese_meaning": "目的",
+    "example_sentence": "What is the purpose of your visit?"
+  },
+  {
+    "id": "f2a3b4c5-d6e7-8901-2345-90dd",
+    "english_word": "Quality",
+    "part_of_speech": "n.",
+    "chinese_meaning": "品質；特質",
+    "example_sentence": "We aim for high quality products."
+  },
+  {
+    "id": "a3b4c5d6-e7f8-9012-3456-01ee",
+    "english_word": "Range",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "範圍；變動",
+    "example_sentence": "The price range is between $10 and $20."
+  },
+  {
+    "id": "b4c5d6e7-f8a9-0123-4567-12ff",
+    "english_word": "Region",
+    "part_of_speech": "n.",
+    "chinese_meaning": "地區；區域",
+    "example_sentence": "This region is famous for its wine."
+  },
+  {
+    "id": "c5d6e7f8-a9b0-1234-5678-23gg",
+    "english_word": "Relevant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "相關的",
+    "example_sentence": "Please provide all relevant information."
+  },
+  {
+    "id": "d6e7f8a9-b0c1-2345-6789-34hh",
+    "english_word": "Require",
+    "part_of_speech": "v.",
+    "chinese_meaning": "需要；要求",
+    "example_sentence": "This task requires a lot of effort."
+  },
+  {
+    "id": "e7f8a9b0-c1d2-3456-7890-45ii",
+    "english_word": "Section",
+    "part_of_speech": "n.",
+    "chinese_meaning": "部分；區段",
+    "example_sentence": "Read section three of the report."
+  },
+  {
+    "id": "f8a9b0c1-d2e3-4567-8901-56jj",
+    "english_word": "Source",
+    "part_of_speech": "n.",
+    "chinese_meaning": "來源；出處",
+    "example_sentence": "What is the source of this information?"
+  },
+  {
+    "id": "a9b0c1d2-e3f4-5678-9012-67kk",
+    "english_word": "Specific",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "具體的；特定的",
+    "example_sentence": "Could you be more specific?"
+  },
+  {
+    "id": "b0c1d2e3-f4a5-6789-0123-78ll",
+    "english_word": "Structure",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "結構；建造",
+    "example_sentence": "The building has a strong steel structure."
+  },
+  {
+    "id": "c1d2e3f4-a5b6-7890-1234-89mm",
+    "english_word": "Suggest",
+    "part_of_speech": "v.",
+    "chinese_meaning": "建議；暗示",
+    "example_sentence": "I suggest we take a break now."
+  },
+  {
+    "id": "d2e3f4a5-b6c7-8901-2345-90nn",
+    "english_word": "Tend",
+    "part_of_speech": "v.",
+    "chinese_meaning": "傾向於；照料",
+    "example_sentence": "He tends to be shy."
+  },
+  {
+    "id": "e3f4a5b6-c7d8-9012-3456-01oo",
+    "english_word": "Theory",
+    "part_of_speech": "n.",
+    "chinese_meaning": "理論",
+    "example_sentence": "He developed a new theory about the universe."
+  },
+  {
+    "id": "f4a5b6c7-d8e9-0123-4567-12pp",
+    "english_word": "Vary",
+    "part_of_speech": "v.",
+    "chinese_meaning": "變化；不同",
+    "example_sentence": "Prices vary depending on the season."
+  },
+  {
+    "id": "g5h6i7j8-k9l0-1234-5678-34qq",
+    "english_word": "Achieve",
+    "part_of_speech": "v.",
+    "chinese_meaning": "達成；實現",
+    "example_sentence": "She worked hard to achieve her goals."
+  },
+  {
+    "id": "h6i7j8k9-l0m1-2345-6789-45rr",
+    "english_word": "Adopt",
+    "part_of_speech": "v.",
+    "chinese_meaning": "採納；領養",
+    "example_sentence": "The company decided to adopt a new strategy."
+  },
+  {
+    "id": "i7j8k9l0-m1n2-3456-7890-56ss",
+    "english_word": "Affect",
+    "part_of_speech": "v.",
+    "chinese_meaning": "影響",
+    "example_sentence": "The cold weather affected our plans."
+  },
+  {
+    "id": "j8k9l0m1-n2o3-4567-8901-67tt",
+    "english_word": "Approach",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "方法；接近",
+    "example_sentence": "Her approach to the problem was unique."
+  },
+  {
+    "id": "k9l0m1n2-o3p4-5678-9012-78uu",
+    "english_word": "Average",
+    "part_of_speech": "n./adj.",
+    "chinese_meaning": "平均；平均的",
+    "example_sentence": "The average age of students is 20."
+  },
+  {
+    "id": "l0m1n2o3-p4q5-6789-0123-89vv",
+    "english_word": "Capable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "有能力的",
+    "example_sentence": "She is capable of doing great things."
+  },
+  {
+    "id": "m1n2o3p4-q5r6-7890-1234-90ww",
+    "english_word": "Combine",
+    "part_of_speech": "v.",
+    "chinese_meaning": "結合",
+    "example_sentence": "You can combine these two ingredients."
+  },
+  {
+    "id": "n2o3p4q5-r6s7-8901-2345-01xx",
+    "english_word": "Complex",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "複雜的",
+    "example_sentence": "This is a complex issue."
+  },
+  {
+    "id": "o3p4q5r6-s7t8-9012-3456-12yy",
+    "english_word": "Consist",
+    "part_of_speech": "v.",
+    "chinese_meaning": "組成；包含",
+    "example_sentence": "The team consists of five members."
+  },
+  {
+    "id": "p4q5r6s7-t8u9-0123-4567-23zz",
+    "english_word": "Constant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "持續的；不斷的",
+    "example_sentence": "The baby needs constant attention."
+  },
+  {
+    "id": "q5r6s7t8-u9v0-1234-5678-34aaa",
+    "english_word": "Create",
+    "part_of_speech": "v.",
+    "chinese_meaning": "創造",
+    "example_sentence": "She likes to create new designs."
+  },
+  {
+    "id": "r6s7t8u9-v0w1-2345-6789-45bbb",
+    "english_word": "Crucial",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "關鍵的；決定性的",
+    "example_sentence": "It's crucial to make a good first impression."
+  },
+  {
+    "id": "s7t8u9v0-w1x2-3456-7890-56ccc",
+    "english_word": "Determine",
+    "part_of_speech": "v.",
+    "chinese_meaning": "決定；確定",
+    "example_sentence": "The police are trying to determine the cause of the accident."
+  },
+  {
+    "id": "t8u9v0w1-x2y3-4567-8901-67ddd",
+    "english_word": "Effect",
+    "part_of_speech": "n.",
+    "chinese_meaning": "效果；影響",
+    "example_sentence": "The medicine had a positive effect on her health."
+  },
+  {
+    "id": "u9v0w1x2-y3z4-5678-9012-78eee",
+    "english_word": "Emphasis",
+    "part_of_speech": "n.",
+    "chinese_meaning": "強調；重點",
+    "example_sentence": "The report places emphasis on sustainability."
+  },
+  {
+    "id": "v0w1x2y3-z4a5-6789-0123-89fff",
+    "english_word": "Encourage",
+    "part_of_speech": "v.",
+    "chinese_meaning": "鼓勵",
+    "example_sentence": "My parents always encouraged me to study hard."
+  },
+  {
+    "id": "w1x2y3z4-a5b6-7890-1234-90ggg",
+    "english_word": "Ensure",
+    "part_of_speech": "v.",
+    "chinese_meaning": "確保",
+    "example_sentence": "Please ensure all windows are closed before you leave."
+  },
+  {
+    "id": "x2y3z4a5-b6c7-8901-2345-01hhh",
+    "english_word": "Essential",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "必要的；本質的",
+    "example_sentence": "Water is essential for life."
+  },
+  {
+    "id": "y3z4a5b6-c7d8-9012-3456-12iii",
+    "english_word": "Examine",
+    "part_of_speech": "v.",
+    "chinese_meaning": "檢查；審查",
+    "example_sentence": "The doctor will examine you tomorrow."
+  },
+  {
+    "id": "z4a5b6c7-d8e9-0123-4567-23jjj",
+    "english_word": "Exist",
+    "part_of_speech": "v.",
+    "chinese_meaning": "存在",
+    "example_sentence": "Do ghosts really exist?"
+  },
+  {
+    "id": "a5b6c7d8-e9f0-1234-5678-34kkk",
+    "english_word": "Expand",
+    "part_of_speech": "v.",
+    "chinese_meaning": "擴展；膨脹",
+    "example_sentence": "The company plans to expand its business."
+  },
+  {
+    "id": "b6c7d8e9-f0a1-2345-6789-45lll",
+    "english_word": "Explore",
+    "part_of_speech": "v.",
+    "chinese_meaning": "探索；考察",
+    "example_sentence": "Let's explore the city center."
+  },
+  {
+    "id": "c7d8e9f0-a1b2-3456-7890-56mmm",
+    "english_word": "Financial",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "財政的；金融的",
+    "example_sentence": "He's facing financial difficulties."
+  },
+  {
+    "id": "d8e9f0a1-b2c3-4567-8901-67nnn",
+    "english_word": "Flexible",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "彈性的；靈活的",
+    "example_sentence": "We need a more flexible approach."
+  },
+  {
+    "id": "e9f0a1b2-c3d4-5678-9012-78ooo",
+    "english_word": "Generate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "產生；生成",
+    "example_sentence": "This machine generates electricity."
+  },
+  {
+    "id": "f0a1b2c3-d4e5-6789-0123-89ppp",
+    "english_word": "Identify",
+    "part_of_speech": "v.",
+    "chinese_meaning": "識別；確認",
+    "example_sentence": "Can you identify the person in this photo?"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-90qqq",
+    "english_word": "Illustrate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "說明；圖解",
+    "example_sentence": "The book is richly illustrated with photos."
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-01rrr",
+    "english_word": "Imply",
+    "part_of_speech": "v.",
+    "chinese_meaning": "暗示；意味著",
+    "example_sentence": "His silence implies agreement."
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-12sss",
+    "english_word": "Increase",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "增加",
+    "example_sentence": "The population continues to increase."
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-23ttt",
+    "english_word": "Influence",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "影響",
+    "example_sentence": "Her parents had a strong influence on her."
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-5678-34uuu",
+    "english_word": "Initial",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "最初的；開始的",
+    "example_sentence": "The initial results were promising."
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-6789-45vvv",
+    "english_word": "Investigate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "調查",
+    "example_sentence": "The police are investigating the crime."
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-7890-56www",
+    "english_word": "Legal",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "合法的；法律的",
+    "example_sentence": "Is this action legal?"
+  },
+  {
+    "id": "b8c9d0e1-f2a3-4567-8901-67xxx",
+    "english_word": "Locate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "定位；找到",
+    "example_sentence": "Can you locate your keys?"
+  },
+  {
+    "id": "c9d0e1f2-a3b4-5678-9012-78yyy",
+    "english_word": "Manage",
+    "part_of_speech": "v.",
+    "chinese_meaning": "管理；設法",
+    "example_sentence": "How do you manage to juggle work and family?"
+  },
+  {
+    "id": "d0e1f2a3-b4c5-6789-0123-89zzz",
+    "english_word": "Mention",
+    "part_of_speech": "v.",
+    "chinese_meaning": "提及",
+    "example_sentence": "Did he mention anything about the meeting?"
+  },
+  {
+    "id": "e1f2a3b4-c5d6-7890-1234-00aaaa",
+    "english_word": "Obtain",
+    "part_of_speech": "v.",
+    "chinese_meaning": "獲得；取得",
+    "example_sentence": "You can obtain more information from the website."
+  },
+  {
+    "id": "f2a3b4c5-d6e7-8901-2345-11bbbb",
+    "english_word": "Original",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "原始的；獨創的",
+    "example_sentence": "Is this the original painting?"
+  },
+  {
+    "id": "a3b4c5d6-e7f8-9012-3456-22cccc",
+    "english_word": "Outcome",
+    "part_of_speech": "n.",
+    "chinese_meaning": "結果；成果",
+    "example_sentence": "We are waiting for the outcome of the negotiations."
+  },
+  {
+    "id": "b4c5d6e7-f8a9-0123-4567-33dddd",
+    "english_word": "Particular",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "特別的；特定的",
+    "example_sentence": "Do you have any particular reason for asking?"
+  },
+  {
+    "id": "c5d6e7f8-a9b0-1234-5678-44eeee",
+    "english_word": "Positive",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "積極的；正面的",
+    "example_sentence": "Try to maintain a positive outlook."
+  },
+  {
+    "id": "d6e7f8a9-b0c1-2345-6789-55ffff",
+    "english_word": "Predict",
+    "part_of_speech": "v.",
+    "chinese_meaning": "預測",
+    "example_sentence": "It's hard to predict the future."
+  },
+  {
+    "id": "e7f8a9b0-c1d2-3456-7890-66gggg",
+    "english_word": "Previous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "先前的；以前的",
+    "example_sentence": "Refer to the previous chapter for more details."
+  },
+  {
+    "id": "f8a9b0c1-d2e3-4567-8901-77hhhh",
+    "english_word": "Primary",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "主要的；首要的",
+    "example_sentence": "Our primary goal is customer satisfaction."
+  },
+  {
+    "id": "a9b0c1d2-e3f4-5678-9012-88iiii",
+    "english_word": "Principle",
+    "part_of_speech": "n.",
+    "chinese_meaning": "原則；原理",
+    "example_sentence": "She has strong moral principles."
+  },
+  {
+    "id": "b0c1d2e3-f4a5-6789-0123-99jjjj",
+    "english_word": "Process",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "過程；處理",
+    "example_sentence": "Learning a new skill is a slow process."
+  },
+  {
+    "id": "c1d2e3f4-a5b6-7890-1234-00kkkk",
+    "english_word": "Publish",
+    "part_of_speech": "v.",
+    "chinese_meaning": "出版；發表",
+    "example_sentence": "The author will publish a new book next year."
+  },
+  {
+    "id": "d2e3f4a5-b6c7-8901-2345-11llll",
+    "english_word": "Purpose",
+    "part_of_speech": "n.",
+    "chinese_meaning": "目的",
+    "example_sentence": "What is the purpose of your visit?"
+  },
+  {
+    "id": "e3f4a5b6-c7d8-9012-3456-22mmmm",
+    "english_word": "Range",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "範圍；變動",
+    "example_sentence": "The price range is between $10 and $20."
+  },
+  {
+    "id": "f4a5b6c7-d8e9-0123-4567-33nnnn",
+    "english_word": "Recognize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "認出；承認",
+    "example_sentence": "I didn't recognize him at first because he'd changed so much."
+  },
+  {
+    "id": "a5b6c7d8-e9f0-1234-5678-44oooo",
+    "english_word": "Reduce",
+    "part_of_speech": "v.",
+    "chinese_meaning": "減少",
+    "example_sentence": "We need to reduce our expenses."
+  },
+  {
+    "id": "b6c7d8e9-f0a1-2345-6789-55pppp",
+    "english_word": "Relevant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "相關的",
+    "example_sentence": "Please provide all relevant information."
+  },
+  {
+    "id": "c7d8e9f0-a1b2-3456-7890-66qqqq",
+    "english_word": "Require",
+    "part_of_speech": "v.",
+    "chinese_meaning": "需要；要求",
+    "example_sentence": "This task requires a lot of effort."
+  },
+  {
+    "id": "d8e9f0a1-b2c3-4567-8901-77rrrr",
+    "english_word": "Research",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "研究",
+    "example_sentence": "She is doing research on climate change."
+  },
+  {
+    "id": "e9f0a1b2-c3d4-5678-9012-88ssss",
+    "english_word": "Respond",
+    "part_of_speech": "v.",
+    "chinese_meaning": "回應；答覆",
+    "example_sentence": "Please respond to my email as soon as possible."
+  },
+  {
+    "id": "f0a1b2c3-d4e5-6789-0123-99tttt",
+    "english_word": "Reveal",
+    "part_of_speech": "v.",
+    "chinese_meaning": "揭露；顯示",
+    "example_sentence": "The investigation revealed the truth."
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-00uuuu",
+    "english_word": "Significant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "重要的；顯著的",
+    "example_sentence": "There has been a significant change in policy."
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-11vvvv",
+    "english_word": "Similar",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "相似的",
+    "example_sentence": "Our ideas are very similar."
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-22wwww",
+    "english_word": "Solution",
+    "part_of_speech": "n.",
+    "chinese_meaning": "解決方案；溶液",
+    "example_sentence": "We need to find a solution to this problem."
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-33xxxx",
+    "english_word": "Strategy",
+    "part_of_speech": "n.",
+    "chinese_meaning": "策略",
+    "example_sentence": "What's your strategy for winning the game?"
+  }
+]

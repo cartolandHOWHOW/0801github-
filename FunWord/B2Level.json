@@ -1,0 +1,1045 @@
+[
+  {
+    "id": "e6a7b8c9-d0e1-2345-6789-abcdef012345",
+    "english_word": "Acquire",
+    "part_of_speech": "v.",
+    "chinese_meaning": "取得；學到",
+    "example_sentence": "She managed to acquire a good knowledge of Spanish during her stay in Madrid."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-7890-bcdef0123456",
+    "english_word": "Assess",
+    "part_of_speech": "v.",
+    "chinese_meaning": "評估；估計",
+    "example_sentence": "We need to assess the risks before making a final decision."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-8901-cdef01234567",
+    "english_word": "Convey",
+    "part_of_speech": "v.",
+    "chinese_meaning": "傳達；表達",
+    "example_sentence": "Please convey my apologies to your sister."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-9012-def012345678",
+    "english_word": "Crucial",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "關鍵的；重要的",
+    "example_sentence": "Timely communication is crucial for the success of the project."
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-0123-ef0123456789",
+    "english_word": "Diminish",
+    "part_of_speech": "v.",
+    "chinese_meaning": "減少；減弱",
+    "example_sentence": "The pain in her knee has diminished significantly."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-1234-f0123456789a",
+    "english_word": "Elaborate",
+    "part_of_speech": "adj./v.",
+    "chinese_meaning": "精緻複雜的；詳細闡述",
+    "example_sentence": "They're making the most elaborate preparations for the wedding."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-2345-0123456789ab",
+    "english_word": "Emphasize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "強調；著重",
+    "example_sentence": "He emphasized the importance of teamwork in his speech."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-3456-123456789abc",
+    "english_word": "Endeavor",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "努力；嘗試",
+    "example_sentence": "We will endeavor to meet your requirements."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-4567-23456789abcd",
+    "english_word": "Erode",
+    "part_of_speech": "v.",
+    "chinese_meaning": "侵蝕；腐蝕",
+    "example_sentence": "Coastal erosion is a serious problem in many parts of the world."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-5678-3456789abcde",
+    "english_word": "Explicit",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "明確的；清楚的",
+    "example_sentence": "The instructions were explicit, leaving no room for misunderstanding."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-6789-456789abcdef",
+    "english_word": "Fluctuate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "波動；變動",
+    "example_sentence": "The stock market tends to fluctuate wildly."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-7890-56789abcdef0",
+    "english_word": "Formulate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "規劃；制定",
+    "example_sentence": "We need to formulate a new strategy for the upcoming quarter."
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-8901-6789abcdef01",
+    "english_word": "Hinder",
+    "part_of_speech": "v.",
+    "chinese_meaning": "阻礙；妨礙",
+    "example_sentence": "Bad weather could hinder our progress."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-9012-789abcdef012",
+    "english_word": "Imply",
+    "part_of_speech": "v.",
+    "chinese_meaning": "暗示；意味著",
+    "example_sentence": "Are you implying that I'm wrong?"
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-0123-89abcdef0123",
+    "english_word": "Inherent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "固有的；內在的",
+    "example_sentence": "There are inherent risks in almost every investment."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-1234-9abcdef01234",
+    "english_word": "Initiate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "開始；發起",
+    "example_sentence": "The company decided to initiate a new training program."
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-2345-abcdef012345",
+    "english_word": "Legitimate",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "合法的；正當的",
+    "example_sentence": "Is his claim to the property legitimate?"
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-3456-bcdef0123456",
+    "english_word": "Minimize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "最小化；使減到最少",
+    "example_sentence": "We aim to minimize the impact of our activities on the environment."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-4567-cdef01234567",
+    "english_word": "Perceive",
+    "part_of_speech": "v.",
+    "chinese_meaning": "察覺；理解",
+    "example_sentence": "How do customers perceive our brand?"
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-5678-def012345678",
+    "english_word": "Presume",
+    "part_of_speech": "v.",
+    "chinese_meaning": "假定；推測",
+    "example_sentence": "I presume you're familiar with the rules."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-6789-ef0123456789",
+    "english_word": "Prevail",
+    "part_of_speech": "v.",
+    "chinese_meaning": "盛行；獲勝",
+    "example_sentence": "Justice will eventually prevail."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-7890-f0123456789a",
+    "english_word": "Qualify",
+    "part_of_speech": "v.",
+    "chinese_meaning": "使具備資格；限定",
+    "example_sentence": "Does he qualify for the scholarship?"
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-8901-0123456789ab",
+    "english_word": "Reinforce",
+    "part_of_speech": "v.",
+    "chinese_meaning": "加強；增援",
+    "example_sentence": "The new evidence helped to reinforce the prosecution's case."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-9012-123456789abc",
+    "english_word": "Substantial",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "大量的；實質性的",
+    "example_sentence": "The company made a substantial profit this year."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-0123-23456789abcd",
+    "english_word": "Undergo",
+    "part_of_speech": "v.",
+    "chinese_meaning": "經歷；承受",
+    "example_sentence": "She had to undergo surgery for her injury."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-1234-3456789abcde",
+    "english_word": "Allocate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "分配；撥出",
+    "example_sentence": "The government will allocate funds for education."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-2345-456789abcdef",
+    "english_word": "Constitute",
+    "part_of_speech": "v.",
+    "chinese_meaning": "構成；組成",
+    "example_sentence": "Women constitute a large proportion of the workforce."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-3456-56789abcdef0",
+    "english_word": "Conceive",
+    "part_of_speech": "v.",
+    "chinese_meaning": "構想；懷孕",
+    "example_sentence": "He conceived the idea of a new software."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-4567-6789abcdef01",
+    "english_word": "Correlate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "相關聯；相關",
+    "example_sentence": "Stress levels often correlate with job satisfaction."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-5678-789abcdef012",
+    "english_word": "Differentiate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "區分；使有差異",
+    "example_sentence": "It's hard to differentiate between the two brands."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-6789-89abcdef0123",
+    "english_word": "Discrepancy",
+    "part_of_speech": "n.",
+    "chinese_meaning": "差異；不一致",
+    "example_sentence": "There's a discrepancy between the two reports."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-7890-9abcdef01234",
+    "english_word": "Emergent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "新興的；緊急的",
+    "example_sentence": "We need to address the emergent issues quickly."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-8901-0abcdef01234",
+    "english_word": "Facilitate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "促進；使便利",
+    "example_sentence": "The new software will facilitate data analysis."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-9012-1abcdef01234",
+    "english_word": "Hence",
+    "part_of_speech": "adv.",
+    "chinese_meaning": "因此；所以",
+    "example_sentence": "The cost of transport is a major expense for industries, hence the need for more efficient systems."
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-0123-2abcdef01234",
+    "english_word": "Hypothesize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "假設；假定",
+    "example_sentence": "Scientists hypothesize that the universe began with a Big Bang."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-1234-3abcdef01234",
+    "english_word": "Implement",
+    "part_of_speech": "v.",
+    "chinese_meaning": "實施；執行",
+    "example_sentence": "The company decided to implement a new policy."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-2345-4abcdef01234",
+    "english_word": "Incorporate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "包含；合併",
+    "example_sentence": "We will incorporate your suggestions into the plan."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-3456-5abcdef01234",
+    "english_word": "Integrate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "整合；融入",
+    "example_sentence": "We need to integrate new technologies into our existing systems."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-4567-6abcdef01234",
+    "english_word": "Interpret",
+    "part_of_speech": "v.",
+    "chinese_meaning": "解釋；理解",
+    "example_sentence": "How do you interpret these instructions?"
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-5678-7abcdef01234",
+    "english_word": "Marginal",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "邊緣的；微小的",
+    "example_sentence": "There was only a marginal improvement in sales."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-6789-8abcdef01234",
+    "english_word": "Moreover",
+    "part_of_speech": "adv.",
+    "chinese_meaning": "此外；而且",
+    "example_sentence": "It was a difficult task; moreover, we were short on time."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-7890-9abcdef01234",
+    "english_word": "Nonetheless",
+    "part_of_speech": "adv.",
+    "chinese_meaning": "儘管如此",
+    "example_sentence": "The weather was cold, but we went for a walk nonetheless."
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-8901-0abcdef01235",
+    "english_word": "Paradox",
+    "part_of_speech": "n.",
+    "chinese_meaning": "悖論；自相矛盾的說法",
+    "example_sentence": "It's a strange paradox that the most remote areas are often the most polluted."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-9012-1abcdef01235",
+    "english_word": "Persist",
+    "part_of_speech": "v.",
+    "chinese_meaning": "堅持；持續",
+    "example_sentence": "If you persist, you will succeed."
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-0123-2abcdef01235",
+    "english_word": "Plausible",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "貌似真實的；可信的",
+    "example_sentence": "His excuse was plausible, but I didn't believe him."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-1234-3abcdef01235",
+    "english_word": "Prescribe",
+    "part_of_speech": "v.",
+    "chinese_meaning": "開藥；規定",
+    "example_sentence": "The doctor prescribed a new medication."
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-2345-4abcdef01235",
+    "english_word": "Profound",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "深刻的；深遠的",
+    "example_sentence": "His death had a profound impact on her."
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-3456-5abcdef01235",
+    "english_word": "Relevance",
+    "part_of_speech": "n.",
+    "chinese_meaning": "相關性",
+    "example_sentence": "Her remarks had no relevance to the discussion."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-4567-6abcdef01235",
+    "english_word": "Subsequently",
+    "part_of_speech": "adv.",
+    "chinese_meaning": "隨後；接著",
+    "example_sentence": "He was injured in the first half and subsequently substituted."
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-5678-7abcdef01235",
+    "english_word": "Undertake",
+    "part_of_speech": "v.",
+    "chinese_meaning": "承擔；著手",
+    "example_sentence": "She undertook the task with great enthusiasm."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-6789-8abcdef01235",
+    "english_word": "Validate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "驗證；確認",
+    "example_sentence": "We need to validate the results of the experiment."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-7890-9abcdef01235",
+    "english_word": "Vulnerable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "脆弱的；易受傷害的",
+    "example_sentence": "Elderly people are particularly vulnerable to the flu."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-8901-0abcdef01236",
+    "english_word": "Abstract",
+    "part_of_speech": "adj./n.",
+    "chinese_meaning": "抽象的；摘要",
+    "example_sentence": "Love is an abstract concept."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-9012-1abcdef01236",
+    "english_word": "Accommodate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "容納；適應",
+    "example_sentence": "The hotel can accommodate up to 200 guests."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-0123-2abcdef01236",
+    "english_word": "Bias",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "偏見；傾向",
+    "example_sentence": "The report showed clear evidence of bias."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-1234-3abcdef01236",
+    "english_word": "Compensate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "補償；彌補",
+    "example_sentence": "Nothing can compensate for the loss of a child."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-2345-4abcdef01236",
+    "english_word": "Comprehend",
+    "part_of_speech": "v.",
+    "chinese_meaning": "理解；領會",
+    "example_sentence": "I couldn't comprehend his reasons for doing it."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-3456-5abcdef01236",
+    "english_word": "Concurrent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "同時發生的；並存的",
+    "example_sentence": "The two events were concurrent."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-4567-6abcdef01236",
+    "english_word": "Confront",
+    "part_of_speech": "v.",
+    "chinese_meaning": "面對；對抗",
+    "example_sentence": "She decided to confront her fears."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-5678-7abcdef01236",
+    "english_word": "Consensus",
+    "part_of_speech": "n.",
+    "chinese_meaning": "共識",
+    "example_sentence": "There is a general consensus on the issue."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-6789-8abcdef01236",
+    "english_word": "Contend",
+    "part_of_speech": "v.",
+    "chinese_meaning": "主張；競爭",
+    "example_sentence": "He contends that the new law is unfair."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-7890-9abcdef01236",
+    "english_word": "Converse",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "交談；相反的事物",
+    "example_sentence": "They spent hours conversing about their travels."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-8901-0abcdef01237",
+    "english_word": "Depict",
+    "part_of_speech": "v.",
+    "chinese_meaning": "描繪；描述",
+    "example_sentence": "The painting depicts a scene from ancient Greece."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-9012-1abcdef01237",
+    "english_word": "Devise",
+    "part_of_speech": "v.",
+    "chinese_meaning": "設計；想出",
+    "example_sentence": "They devised a plan to escape."
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-0123-2abcdef01237",
+    "english_word": "Discern",
+    "part_of_speech": "v.",
+    "chinese_meaning": "辨別；識破",
+    "example_sentence": "It's difficult to discern the truth from the lies."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-1234-3abcdef01237",
+    "english_word": "Dispel",
+    "part_of_speech": "v.",
+    "chinese_meaning": "驅散；消除",
+    "example_sentence": "We want to dispel any myths about the product."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-2345-4abcdef01237",
+    "english_word": "Elicit",
+    "part_of_speech": "v.",
+    "chinese_meaning": "引出；套取",
+    "example_sentence": "Her comments elicited a great deal of laughter."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-3456-5abcdef01237",
+    "english_word": "Encompass",
+    "part_of_speech": "v.",
+    "chinese_meaning": "包含；圍繞",
+    "example_sentence": "The course encompasses a wide range of topics."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-4567-6abcdef01237",
+    "english_word": "Exacerbate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "惡化；加劇",
+    "example_sentence": "The new policy could exacerbate the problem."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-5678-7abcdef01237",
+    "english_word": "Exemplify",
+    "part_of_speech": "v.",
+    "chinese_meaning": "例證；示範",
+    "example_sentence": "His kindness exemplifies the true spirit of humanity."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-6789-8abcdef01237",
+    "english_word": "Exhibit",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "展示；展覽品",
+    "example_sentence": "She exhibited great courage in the face of danger."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-7890-9abcdef01237",
+    "english_word": "Fathom",
+    "part_of_speech": "v.",
+    "chinese_meaning": "理解；測量（深度）",
+    "example_sentence": "I can't fathom why he would do such a thing."
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-8901-0abcdef01238",
+    "english_word": "Foster",
+    "part_of_speech": "v.",
+    "chinese_meaning": "培養；促進",
+    "example_sentence": "We aim to foster a sense of community."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-9012-1abcdef01238",
+    "english_word": "Gauge",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "測量；判斷；量規",
+    "example_sentence": "It's difficult to gauge the public's reaction."
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-0123-2abcdef01238",
+    "english_word": "Highlight",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "強調；最精彩的部分",
+    "example_sentence": "The report highlights the need for more funding."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-1234-3abcdef01238",
+    "english_word": "Impediment",
+    "part_of_speech": "n.",
+    "chinese_meaning": "障礙；妨礙",
+    "example_sentence": "Lack of funding is a major impediment to progress."
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-2345-4abcdef01238",
+    "english_word": "Incentive",
+    "part_of_speech": "n.",
+    "chinese_meaning": "獎勵；動機",
+    "example_sentence": "There's no incentive for people to save energy."
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-3456-5abcdef01238",
+    "english_word": "Incur",
+    "part_of_speech": "v.",
+    "chinese_meaning": "招致；蒙受",
+    "example_sentence": "You may incur additional charges for this service."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-4567-6abcdef01238",
+    "english_word": "Indigenous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "本土的；原住民的",
+    "example_sentence": "The indigenous people of the area have a rich culture."
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-5678-7abcdef01238",
+    "english_word": "Inequitable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "不公平的；不公正的",
+    "example_sentence": "The distribution of wealth is often inequitable."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-6789-8abcdef01238",
+    "english_word": "Infer",
+    "part_of_speech": "v.",
+    "chinese_meaning": "推斷；暗示",
+    "example_sentence": "What can you infer from this statement?"
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-7890-9abcdef01238",
+    "english_word": "Mitigate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "減輕；緩和",
+    "example_sentence": "We need to mitigate the effects of climate change."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-8901-0abcdef01239",
+    "english_word": "Optimize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "優化；最佳化",
+    "example_sentence": "We need to optimize our website for search engines."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-9012-1abcdef01239",
+    "english_word": "Paradigm",
+    "part_of_speech": "n.",
+    "chinese_meaning": "範例；典範",
+    "example_sentence": "The internet has created a new paradigm for business."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-0123-2abcdef01239",
+    "english_word": "Precede",
+    "part_of_speech": "v.",
+    "chinese_meaning": "領先；在...之前",
+    "example_sentence": "A short speech will precede the awards ceremony."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-1234-3abcdef01239",
+    "english_word": "Predominant",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "主要的；佔優勢的",
+    "example_sentence": "The predominant color in the painting is blue."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-2345-4abcdef01239",
+    "english_word": "Premise",
+    "part_of_speech": "n.",
+    "chinese_meaning": "前提；假設",
+    "example_sentence": "The theory is based on a false premise."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-3456-5abcdef01239",
+    "english_word": "Quantify",
+    "part_of_speech": "v.",
+    "chinese_meaning": "量化；確定數量",
+    "example_sentence": "It's difficult to quantify the benefits of this program."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-4567-6abcdef01239",
+    "english_word": "Reconcile",
+    "part_of_speech": "v.",
+    "chinese_meaning": "和解；調和",
+    "example_sentence": "It's difficult to reconcile these two opposing viewpoints."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-5678-7abcdef01239",
+    "english_word": "Render",
+    "part_of_speech": "v.",
+    "chinese_meaning": "使成為；提供",
+    "example_sentence": "The accident rendered him unable to walk."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-6789-8abcdef01239",
+    "english_word": "Scrutinize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "仔細檢查；詳審",
+    "example_sentence": "The police scrutinized the crime scene for clues."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-7890-9abcdef01239",
+    "english_word": "Spatial",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "空間的",
+    "example_sentence": "Humans have a strong sense of spatial awareness."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-8901-0abcdef01240",
+    "english_word": "Substitute",
+    "part_of_speech": "n./v.",
+    "chinese_meaning": "替代品；代替",
+    "example_sentence": "Margarine can be used as a substitute for butter."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-9012-1abcdef01240",
+    "english_word": "Sufficient",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "足夠的",
+    "example_sentence": "Is that a sufficient amount of food for everyone?"
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-0123-2abcdef01240",
+    "english_word": "Supervise",
+    "part_of_speech": "v.",
+    "chinese_meaning": "監督；管理",
+    "example_sentence": "She supervises a team of 10 employees."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-1234-3abcdef01240",
+    "english_word": "Sustain",
+    "part_of_speech": "v.",
+    "chinese_meaning": "維持；承受",
+    "example_sentence": "The pillars sustain the weight of the roof."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-2345-4abcdef01240",
+    "english_word": "Synthesize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "合成；綜合",
+    "example_sentence": "The committee will synthesize the findings of the report."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-3456-5abcdef01240",
+    "english_word": "Tangible",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "有形的；實體的",
+    "example_sentence": "We need to see some tangible results."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-4567-6abcdef01240",
+    "english_word": "Undermine",
+    "part_of_speech": "v.",
+    "chinese_meaning": "損害；逐漸削弱",
+    "example_sentence": "Criticism can undermine a child's confidence."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-5678-7abcdef01240",
+    "english_word": "Unprecedented",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "前所未有的",
+    "example_sentence": "The storm caused unprecedented damage."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-6789-8abcdef01240",
+    "english_word": "Versatile",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "多才多藝的；多功能的",
+    "example_sentence": "He's a versatile actor who can play many different roles."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-7890-9abcdef01240",
+    "english_word": "Viable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "可行的；能活下去的",
+    "example_sentence": "Is this a viable solution to the problem?"
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-8901-0abcdef01241",
+    "english_word": "Vary",
+    "part_of_speech": "v.",
+    "chinese_meaning": "變化；不同",
+    "example_sentence": "Prices vary depending on the season."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-9012-1abcdef01241",
+    "english_word": "Abstract",
+    "part_of_speech": "adj./n.",
+    "chinese_meaning": "抽象的；摘要",
+    "example_sentence": "Love is an abstract concept."
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-0123-2abcdef01241",
+    "english_word": "Accountable",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "負有責任的",
+    "example_sentence": "Managers are accountable for the performance of their team."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-1234-3abcdef01241",
+    "english_word": "Adequate",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "足夠的；適當的",
+    "example_sentence": "Do you have adequate insurance coverage?"
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-2345-4abcdef01241",
+    "english_word": "Advocate",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "提倡；擁護者",
+    "example_sentence": "He's a strong advocate for human rights."
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-3456-5abcdef01241",
+    "english_word": "Amend",
+    "part_of_speech": "v.",
+    "chinese_meaning": "修改；修正",
+    "example_sentence": "They voted to amend the constitution."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-4567-6abcdef01241",
+    "english_word": "Analogous",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "類似的；可比擬的",
+    "example_sentence": "The human brain is analogous to a computer."
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-5678-7abcdef01241",
+    "english_word": "Anticipate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "預期；預料",
+    "example_sentence": "We anticipate a difficult period ahead."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-6789-8abcdef01241",
+    "english_word": "Apparent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "顯然的；表面的",
+    "example_sentence": "It was apparent that he was unwell."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-7890-9abcdef01241",
+    "english_word": "Arbitrary",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "任意的；武斷的",
+    "example_sentence": "The decision seemed arbitrary."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-8901-0abcdef01242",
+    "english_word": "Concealed",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "隱藏的；隱蔽的",
+    "example_sentence": "The hidden camera was well concealed."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-9012-1abcdef01242",
+    "english_word": "Conform",
+    "part_of_speech": "v.",
+    "chinese_meaning": "符合；遵從",
+    "example_sentence": "All products must conform to safety standards."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-0123-2abcdef01242",
+    "english_word": "Consolidate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "鞏固；合併",
+    "example_sentence": "The two companies decided to consolidate."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-1234-3abcdef01242",
+    "english_word": "Contradict",
+    "part_of_speech": "v.",
+    "chinese_meaning": "反駁；與...矛盾",
+    "example_sentence": "His actions contradict his words."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-2345-4abcdef01242",
+    "english_word": "Deteriorate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "惡化；變壞",
+    "example_sentence": "The patient's condition began to deteriorate."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-3456-5abcdef01242",
+    "english_word": "Devastate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "破壞；使震驚",
+    "example_sentence": "The hurricane devastated the coastal town."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-4567-6abcdef01242",
+    "english_word": "Disseminate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "散佈；傳播",
+    "example_sentence": "The organization disseminates information about cancer."
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-5678-7abcdef01242",
+    "english_word": "Erode",
+    "part_of_speech": "v.",
+    "chinese_meaning": "侵蝕；腐蝕",
+    "example_sentence": "Coastal erosion is a serious problem in many parts of the world."
+  },
+  {
+    "id": "e6f7a8b9-c0d1-2345-6789-8abcdef01242",
+    "english_word": "Exceed",
+    "part_of_speech": "v.",
+    "chinese_meaning": "超過",
+    "example_sentence": "Do not exceed the recommended dose."
+  },
+  {
+    "id": "f7a8b9c0-d1e2-3456-7890-9abcdef01242",
+    "english_word": "Execute",
+    "part_of_speech": "v.",
+    "chinese_meaning": "執行；處決",
+    "example_sentence": "The plan was executed flawlessly."
+  },
+  {
+    "id": "a8b9c0d1-e2f3-4567-8901-0abcdef01243",
+    "english_word": "Extract",
+    "part_of_speech": "v./n.",
+    "chinese_meaning": "提取；萃取物",
+    "example_sentence": "They extracted the tooth painlessly."
+  },
+  {
+    "id": "b9c0d1e2-f3a4-5678-9012-1abcdef01243",
+    "english_word": "Feasible",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "可行的",
+    "example_sentence": "Is it feasible to complete the project by next month?"
+  },
+  {
+    "id": "c0d1e2f3-a4b5-6789-0123-2abcdef01243",
+    "english_word": "Foresee",
+    "part_of_speech": "v.",
+    "chinese_meaning": "預見；預知",
+    "example_sentence": "We don't foresee any problems."
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-1234-3abcdef01243",
+    "english_word": "Impediment",
+    "part_of_speech": "n.",
+    "chinese_meaning": "障礙；妨礙",
+    "example_sentence": "Lack of funding is a major impediment to progress."
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-2345-4abcdef01243",
+    "english_word": "Inclusion",
+    "part_of_speech": "n.",
+    "chinese_meaning": "包含；納入",
+    "example_sentence": "The inclusion of all groups is important for diversity."
+  },
+  {
+    "id": "f3a4b5c6-d7e8-9012-3456-5abcdef01243",
+    "english_word": "Inconsistent",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "不一致的；矛盾的",
+    "example_sentence": "His statements were inconsistent with the facts."
+  },
+  {
+    "id": "a4b5c6d7-e8f9-0123-4567-6abcdef01243",
+    "english_word": "Instigate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "煽動；發起",
+    "example_sentence": "They were accused of instigating a riot."
+  },
+  {
+    "id": "b5c6d7e8-f9a0-1234-5678-7abcdef01243",
+    "english_word": "Intricate",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "錯綜複雜的",
+    "example_sentence": "The watch has an intricate mechanism."
+  },
+  {
+    "id": "c6d7e8f9-a0b1-2345-6789-8abcdef01243",
+    "english_word": "Manifest",
+    "part_of_speech": "v./adj.",
+    "chinese_meaning": "顯現；明顯的",
+    "example_sentence": "His frustration began to manifest itself."
+  },
+  {
+    "id": "d7e8f9a0-b1c2-3456-7890-9abcdef01243",
+    "english_word": "Mitigate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "減輕；緩和",
+    "example_sentence": "We need to mitigate the effects of climate change."
+  },
+  {
+    "id": "e8f9a0b1-c2d3-4567-8901-0abcdef01244",
+    "english_word": "Navigate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "導航；航行",
+    "example_sentence": "It's difficult to navigate through the crowded streets."
+  },
+  {
+    "id": "f9a0b1c2-d3e4-5678-9012-1abcdef01244",
+    "english_word": "Oblivious",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "未察覺的；健忘的",
+    "example_sentence": "He seemed oblivious to the danger."
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-0123-2abcdef01244",
+    "english_word": "Optimize",
+    "part_of_speech": "v.",
+    "chinese_meaning": "優化；最佳化",
+    "example_sentence": "We need to optimize our website for search engines."
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-1234-3abcdef01244",
+    "english_word": "Perpetuate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "使永存；使持續",
+    "example_sentence": "These policies will only perpetuate poverty."
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-2345-4abcdef01244",
+    "english_word": "Prevalence",
+    "part_of_speech": "n.",
+    "chinese_meaning": "流行；普遍",
+    "example_sentence": "The prevalence of obesity is increasing."
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-3456-5abcdef01244",
+    "english_word": "Proficient",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "熟練的；精通的",
+    "example_sentence": "She's proficient in several languages."
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-4567-6abcdef01244",
+    "english_word": "Reiterate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "重申；重複",
+    "example_sentence": "Let me reiterate my main points."
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-5678-7abcdef01244",
+    "english_word": "Robust",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "強健的；穩固的",
+    "example_sentence": "The system needs to be robust enough to handle high traffic."
+  },
+  {
+    "id": "a6b7c8d9-e0f1-2345-6789-8abcdef01244",
+    "english_word": "Seamless",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "無縫的；流暢的",
+    "example_sentence": "The transition was seamless."
+  },
+  {
+    "id": "b7c8d9e0-f1a2-3456-7890-9abcdef01244",
+    "english_word": "Sophisticated",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "精密的；世故的",
+    "example_sentence": "The new system is highly sophisticated."
+  },
+  {
+    "id": "c8d9e0f1-a2b3-4567-8901-0abcdef01245",
+    "english_word": "Strive",
+    "part_of_speech": "v.",
+    "chinese_meaning": "努力；奮鬥",
+    "example_sentence": "We should always strive for excellence."
+  },
+  {
+    "id": "d9e0f1a2-b3c4-5678-9012-1abcdef01245",
+    "english_word": "Subsequently",
+    "part_of_speech": "adv.",
+    "chinese_meaning": "隨後；接著",
+    "example_sentence": "He was injured in the first half and subsequently substituted."
+  },
+  {
+    "id": "e0f1a2b3-c4d5-6789-0123-2abcdef01245",
+    "english_word": "Tentative",
+    "part_of_speech": "adj.",
+    "chinese_meaning": "暫時的；試驗性的",
+    "example_sentence": "We made a tentative arrangement to meet next week."
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7890-1234-3abcdef01245",
+    "english_word": "Undertake",
+    "part_of_speech": "v.",
+    "chinese_meaning": "承擔；著手",
+    "example_sentence": "She undertook the task with great enthusiasm."
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-2345-4abcdef01245",
+    "english_word": "Unravel",
+    "part_of_speech": "v.",
+    "chinese_meaning": "解開；闡明",
+    "example_sentence": "Detectives are trying to unravel the mystery."
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-3456-5abcdef01245",
+    "english_word": "Validate",
+    "part_of_speech": "v.",
+    "chinese_meaning": "驗證；確認",
+    "example_sentence": "We need to validate the results of the experiment."
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-4567-6abcdef01245",
+    "english_word": "Vary",
+    "part_of_speech": "v.",
+    "chinese_meaning": "變化；不同",
+    "example_sentence": "Prices vary depending on the season."
+  }
+]
